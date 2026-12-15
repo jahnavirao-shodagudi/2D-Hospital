@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, PhoneCall, ShieldCheck, Building2 } from 'lucide-react';
+import { ArrowRight, PhoneCall, ShieldCheck, Building2, Map } from 'lucide-react';
 import { HOSPITAL_IMAGES } from '../data/hospitalData';
 
 interface HeroSectionProps {
@@ -96,8 +96,9 @@ export function HeroSection({
             <button
               type="button"
               onClick={() => onJumpToSection('campus-map')}
-              className="text-teal-800 font-semibold hover:underline cursor-pointer whitespace-nowrap"
+              className="text-teal-800 font-semibold hover:underline cursor-pointer whitespace-nowrap inline-flex items-center gap-1.5"
             >
+              <Map className="w-4 h-4" aria-hidden="true" />
               Open 2D Campus Map
             </button>
           </div>
