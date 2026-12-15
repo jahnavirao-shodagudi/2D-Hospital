@@ -31,7 +31,7 @@ export function DoctorsDirectory({ onBookDoctor }: DoctorsDirectoryProps) {
           <p className="text-xs font-semibold uppercase tracking-wider text-teal-800 mb-2">
             Medical Faculty
           </p>
-          <h2 className="text-3xl font-bold text-slate-900 tracking-tight">
+          <h2 className="text-3xl font-bold text-teal-900 tracking-tight">
             Find a Board-Certified Specialist
           </h2>
           <p className="text-sm text-slate-600 mt-2">
