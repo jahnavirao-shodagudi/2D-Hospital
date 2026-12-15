@@ -40,7 +40,7 @@ export function DepartmentsSection({ onBookDepartment }: DepartmentsSectionProps
             >
               <div>
                 {dept.image && (
-                  <div className={`group w-full overflow-hidden bg-slate-100 ${isWideFeature ? 'h-56 sm:h-64' : 'h-48'}`}>
+                  <div className={`group relative w-full overflow-hidden bg-slate-100 ${isWideFeature ? 'h-56 sm:h-64' : 'h-48'}`}>
                     {hasImage ? (
                       <img
                         src={dept.image}
@@ -54,6 +54,27 @@ export function DepartmentsSection({ onBookDepartment }: DepartmentsSectionProps
                     ) : (
                       <div className="w-full h-full bg-gradient-to-br from-slate-100 to-teal-50 flex items-center justify-center">
                         <Stethoscope className="w-8 h-8 text-teal-700" />
+                      </div>
+                    )}
+                    {dept.id === 'neurology' && hasImage && (
+                      <div className="absolute bottom-2 right-2 rounded bg-slate-950/75 px-2 py-1 text-[10px] font-medium text-white">
+                        <a
+                          href="https://www.flickr.com/photos/53133240@N00/223220955"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:underline"
+                        >
+                          Big MRI by Muffet
+                        </a>
+                        {' · '}
+                        <a
+                          href="https://creativecommons.org/licenses/by/2.0/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:underline"
+                        >
+                          CC BY 2.0
+                        </a>
                       </div>
                     )}
                   </div>
