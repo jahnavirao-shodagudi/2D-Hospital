@@ -140,6 +140,7 @@ export const DOCTORS: Doctor[] = [
     experience: '15 Years',
     initials: 'RC',
     avatarColor: 'bg-amber-50 text-amber-800 border-amber-200',
+    image: HOSPITAL_IMAGES.doctorMale,
     bio: 'Board-certified emergency physician leading rapid stroke protocols, disaster triage, and bedside point-of-care ultrasound.',
     availableDays: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'],
     languages: ['English', 'Mandarin'],
