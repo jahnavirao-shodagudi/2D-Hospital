@@ -38,9 +38,9 @@ export function Navbar({ onOpenBooking, activeSection, onNavigate }: NavbarProps
             onNavigate('top');
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
-          className="flex items-center gap-2 text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 font-display focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 rounded"
+          className="group flex items-center gap-2 text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 font-display focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 rounded"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-700 text-white" aria-hidden="true">
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-700 text-white transition-transform duration-300 ease-out group-hover:scale-110 motion-reduce:transition-none motion-reduce:group-hover:scale-100" aria-hidden="true">
             <HeartPulse className="h-5 w-5" />
           </span>
           Apex Care
