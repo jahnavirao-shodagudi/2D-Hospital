@@ -95,7 +95,7 @@ export function HeroSection({
             <button
               type="button"
               onClick={() => onJumpToSection('campus-map')}
-              className="text-teal-800 font-semibold hover:underline cursor-pointer whitespace-nowrap inline-flex items-center gap-1.5"
+              className="text-black font-semibold hover:underline cursor-pointer whitespace-nowrap inline-flex items-center gap-1.5"
             >
               <Map className="w-4 h-4" aria-hidden="true" />
               Open 2D Campus Map
