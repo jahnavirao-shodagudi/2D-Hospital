@@ -170,6 +170,7 @@ export const DOCTORS: Doctor[] = [
     experience: '20 Years',
     initials: 'AP',
     avatarColor: 'bg-sky-50 text-sky-800 border-sky-200',
+    image: HOSPITAL_IMAGES.doctorMale,
     bio: 'Dedicated to neonatal intensive care, congenital cardiopulmonary stabilization, and family-centered pediatric care.',
     availableDays: ['Wed', 'Fri'],
     languages: ['English'],
