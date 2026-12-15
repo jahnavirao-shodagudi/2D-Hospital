@@ -29,7 +29,7 @@ export function DepartmentsSection({ onBookDepartment }: DepartmentsSectionProps
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {DEPARTMENTS.map((dept, index) => {
           const hasImage = Boolean(dept.image) && !failedImages[dept.id];
-          const isWideFeature = index === 0;
+          const isWideFeature = index === 0 || dept.id === 'neurology';
 
           return (
             <div
