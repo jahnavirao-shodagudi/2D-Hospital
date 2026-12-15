@@ -33,7 +33,7 @@ export function HeroSection({
             </div>
 
             <h1
-              className="text-4xl sm:text-5xl lg:text-[3.35rem] font-bold text-slate-900 tracking-tight leading-[1.12]"
+              className="text-4xl sm:text-5xl lg:text-[3.35rem] font-bold text-teal-900 tracking-tight leading-[1.12]"
               style={{ textWrap: 'balance' }}
             >
               Precision medicine designed around calm, human recovery.
