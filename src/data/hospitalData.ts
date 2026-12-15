@@ -155,6 +155,7 @@ export const DOCTORS: Doctor[] = [
     experience: '16 Years',
     initials: 'SS',
     avatarColor: 'bg-emerald-50 text-emerald-800 border-emerald-200',
+    image: HOSPITAL_IMAGES.doctorFemale,
     bio: 'Recognized for robotic-assisted knee and hip arthroplasty utilizing rapid-recovery physical therapy protocols.',
     availableDays: ['Mon', 'Thu', 'Fri'],
     languages: ['English', 'French'],
