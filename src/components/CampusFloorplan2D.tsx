@@ -78,7 +78,7 @@ export function CampusFloorplan2D({ onBookDepartment }: CampusFloorplan2DProps) 
           <p className="text-xs font-semibold uppercase tracking-wider text-teal-800 mb-2">
             2D Campus Wayfinding
           </p>
-          <h2 className="text-3xl font-bold text-slate-900 tracking-tight">
+          <h2 className="text-3xl font-bold text-teal-900 tracking-tight">
             Interactive Hospital Floorplan & Live Wait Times
           </h2>
           <p className="text-sm text-slate-600 mt-2 max-w-2xl">
