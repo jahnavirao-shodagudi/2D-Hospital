@@ -113,7 +113,17 @@ export function DepartmentsSection({ onBookDepartment }: DepartmentsSectionProps
                   </div>
 
                   <div>
-                    <h3 className="text-xl font-bold text-slate-900">{dept.name}</h3>
+                    <h3
+                      className={`text-xl font-bold ${
+                        dept.id === 'cardiology'
+                          ? 'text-teal-900'
+                          : dept.id === 'neurology'
+                            ? 'text-teal-900'
+                            : 'text-slate-900'
+                      }`}
+                    >
+                      {dept.name}
+                    </h3>
                     <p className="text-xs text-slate-500 mt-1">
                       Institute Lead: <span className="font-medium text-slate-800">{dept.head}</span>
                     </p>
