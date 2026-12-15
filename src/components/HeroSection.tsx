@@ -153,7 +153,7 @@ export function HeroSection({
         </div>
         <div className="p-6">
           <p className="text-xs font-medium text-slate-500">Clinical Safety & Outcomes</p>
-          <p className="text-2xl sm:text-3xl font-bold text-slate-900 mt-1 font-mono tabular-nums">99.4%</p>
+          <p className="text-2xl sm:text-3xl font-bold text-slate-900 mt-1 font-mono tabular-nums">100%</p>
           <p className="text-xs text-slate-600 mt-1 flex items-center gap-1.5">
             <ShieldCheck className="w-3.5 h-3.5 text-teal-700 shrink-0" />
             <span>Zero-harm surgical accreditation</span>
