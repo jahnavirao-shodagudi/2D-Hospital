@@ -40,7 +40,7 @@ export function DepartmentsSection({ onBookDepartment }: DepartmentsSectionProps
             >
               <div>
                 {dept.image && (
-                  <div className={`w-full overflow-hidden bg-slate-100 ${isWideFeature ? 'h-56 sm:h-64' : 'h-48'}`}>
+                  <div className={`group w-full overflow-hidden bg-slate-100 ${isWideFeature ? 'h-56 sm:h-64' : 'h-48'}`}>
                     {hasImage ? (
                       <img
                         src={dept.image}
@@ -49,7 +49,7 @@ export function DepartmentsSection({ onBookDepartment }: DepartmentsSectionProps
                         onError={() =>
                           setFailedImages((prev) => ({ ...prev, [dept.id]: true }))
                         }
-                        className="w-full h-full object-cover"
+                        className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                       />
                     ) : (
                       <div className="w-full h-full bg-gradient-to-br from-slate-100 to-teal-50 flex items-center justify-center">
