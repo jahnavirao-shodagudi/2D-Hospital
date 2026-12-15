@@ -77,6 +77,27 @@ export function DepartmentsSection({ onBookDepartment }: DepartmentsSectionProps
                         </a>
                       </div>
                     )}
+                    {dept.id === 'emergency' && hasImage && (
+                      <div className="absolute bottom-2 right-2 max-w-[95%] rounded bg-slate-950/75 px-2 py-1 text-right text-[10px] font-medium text-white">
+                        <a
+                          href="https://www.flickr.com/photos/122687277@N03/54400230748"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:underline"
+                        >
+                          Box Hill Hospital ambulance entrance · philip.mallis
+                        </a>
+                        {' · '}
+                        <a
+                          href="https://creativecommons.org/licenses/by-sa/2.0/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:underline"
+                        >
+                          CC BY-SA 2.0
+                        </a>
+                      </div>
+                    )}
                   </div>
                 )}
 
