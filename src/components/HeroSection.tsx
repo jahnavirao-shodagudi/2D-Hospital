@@ -105,14 +105,14 @@ export function HeroSection({
 
         {/* Right Column: Full-bleed Architectural Hospital Atrium */}
         <div className="lg:col-span-6">
-          <div className="relative w-full h-80 sm:h-96 lg:h-full min-h-[380px] rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">
+          <div className="group relative w-full h-80 sm:h-96 lg:h-full min-h-[380px] rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">
             {!imgError ? (
               <img
                 src={HOSPITAL_IMAGES.heroAtrium}
                 alt="Sunlit limestone atrium inside Apex Care Medical Center pavilion with reception desk and olive courtyard"
                 referrerPolicy="no-referrer"
                 onError={() => setImgError(true)}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
               />
             ) : (
               <div className="w-full h-full bg-gradient-to-br from-slate-100 via-teal-50 to-slate-200 flex flex-col items-center justify-center p-8 text-center">
