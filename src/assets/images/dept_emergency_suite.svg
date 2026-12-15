@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" fill="none">
+  <title>Emergency and trauma treatment bay</title>
+  <desc>A clean trauma bay with a hospital bed, patient monitor, and emergency equipment.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1200" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F8F9"/>
+      <stop offset="1" stop-color="#DCE9EC"/>
+    </linearGradient>
+    <linearGradient id="monitor" x1="852" y1="112" x2="1044" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A3947"/>
+      <stop offset="1" stop-color="#102832"/>
+    </linearGradient>
+    <linearGradient id="mattress" x1="310" y1="342" x2="838" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D8E8EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#wall)"/>
+  <rect y="468" width="1200" height="132" fill="#CBDDE1"/>
+  <path d="M0 468H1200" stroke="#B2C9CE" stroke-width="4"/>
+  <rect x="52" y="58" width="740" height="286" rx="14" fill="#E4EEF0"/>
+  <rect x="72" y="78" width="700" height="246" rx="8" fill="#EFF5F6"/>
+  <path d="M72 120H772" stroke="#CFDEE1" stroke-width="4"/>
+  <rect x="100" y="91" width="140" height="184" rx="10" fill="#D9E7E9"/>
+  <rect x="115" y="108" width="110" height="104" rx="6" fill="#183B48"/>
+  <path d="M125 160H140L149 143L162 180L176 137L187 160H214" stroke="#75D1C4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M125 190H214M125 199H190" stroke="#73949C" stroke-width="3" stroke-linecap="round"/>
+  <rect x="116" y="229" width="108" height="10" rx="5" fill="#AEC5CA"/>
+  <rect x="116" y="247" width="75" height="8" rx="4" fill="#C0D2D6"/>
+  <rect x="280" y="92" width="222" height="155" rx="12" fill="#DCE8EA"/>
+  <rect x="297" y="109" width="188" height="112" rx="7" fill="#FFFFFF"/>
+  <rect x="317" y="127" width="148" height="12" rx="6" fill="#B7CDD1"/>
+  <rect x="317" y="151" width="100" height="9" rx="4.5" fill="#C8D9DC"/>
+  <rect x="317" y="171" width="130" height="9" rx="4.5" fill="#C8D9DC"/>
+  <path d="M317 202H465" stroke="#D8E6E8" stroke-width="5"/>
+  <rect x="550" y="101" width="192" height="18" rx="9" fill="#D4E1E3"/>
+  <rect x="570" y="139" width="156" height="12" rx="6" fill="#E0EAEC"/>
+  <rect x="570" y="165" width="120" height="12" rx="6" fill="#E0EAEC"/>
+  <rect x="566" y="210" width="164" height="94" rx="10" fill="#F9FCFC" stroke="#CFDEE1" stroke-width="3"/>
+  <path d="M585 257H605L615 238L631 278L646 245L657 257H710" stroke="#43A99F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="840" y="98" width="222" height="158" rx="14" fill="#385965"/>
+  <rect x="853" y="111" width="196" height="130" rx="8" fill="url(#monitor)"/>
+  <path d="M870 171H893L904 151L918 194L931 158L942 171H965L976 145L990 197L1005 171H1032" stroke="#63D7C6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M872 217H905M924 217H958M978 217H1028" stroke="#75A2AA" stroke-width="4" stroke-linecap="round"/>
+  <rect x="917" y="256" width="68" height="17" rx="8.5" fill="#6F8F97"/>
+  <path d="M951 273V421" stroke="#6F8990" stroke-width="12"/>
+  <path d="M915 421H987M929 421L907 457M973 421L996 457" stroke="#6F8990" stroke-width="10" stroke-linecap="round"/>
+  <rect x="330" y="338" width="520" height="56" rx="16" fill="url(#mattress)" stroke="#9CB8BF" stroke-width="4"/>
+  <rect x="352" y="328" width="108" height="28" rx="14" fill="#F9FCFC" stroke="#B7CDD1" stroke-width="3"/>
+  <path d="M328 359H288V411H325M850 358H878V411H850" stroke="#6E8C94" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M390 394V455M791 394V455" stroke="#78939A" stroke-width="14" stroke-linecap="round"/>
+  <rect x="368" y="451" width="444" height="16" rx="8" fill="#607E86"/>
+  <circle cx="397" cy="480" r="13" fill="#435F67"/>
+  <circle cx="782" cy="480" r="13" fill="#435F67"/>
+  <path d="M1090 130V379M1073 130H1107" stroke="#819BA1" stroke-width="9" stroke-linecap="round"/>
+  <path d="M1078 154H1102M1080 178H1100" stroke="#A8BEC2" stroke-width="5" stroke-linecap="round"/>
+  <path d="M1090 379L1068 421M1090 379L1112 421M1068 421H1112" stroke="#819BA1" stroke-width="8" stroke-linecap="round"/>
+  <rect x="1045" y="421" width="90" height="36" rx="8" fill="#EDF4F5" stroke="#A8BEC2" stroke-width="3"/>
+  <path d="M1060 433H1120M1060 443H1102" stroke="#BCD0D4" stroke-width="4" stroke-linecap="round"/>
+  <rect x="506" y="42" width="190" height="12" rx="6" fill="#FFFFFF" opacity=".9"/>
+</svg>

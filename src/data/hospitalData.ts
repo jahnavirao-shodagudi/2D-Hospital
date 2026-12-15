@@ -12,6 +12,7 @@ export const HOSPITAL_IMAGES = {
   heroAtrium: '/src/assets/images/hero_hospital_atrium_1797318454576.jpg',
   cardiologySuite: '/src/assets/images/dept_cardiology_suite_1797318454674.jpg',
   neurologySuite: '/src/assets/images/dept_neurology_suite.jpg',
+  emergencySuite: '/src/assets/images/dept_emergency_suite.svg',
   patientLounge: '/src/assets/images/dept_patient_lounge_1797318456145.jpg',
   doctorFemale: '/src/assets/images/doctor_portrait_female_1797318456790.jpg',
   doctorMale: '/src/assets/images/doctor_portrait_male_1797318455832.jpg',
@@ -58,6 +59,7 @@ export const DEPARTMENTS: Department[] = [
     bedsAvailable: 22,
     waitTimeMinutes: 6,
     equipment: ['Rapid CT Scanner', 'ECMO Life Support', 'Point-of-Care Lab'],
+    image: HOSPITAL_IMAGES.emergencySuite,
   },
   {
     id: 'orthopedics',
