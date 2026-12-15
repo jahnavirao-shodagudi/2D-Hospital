@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { HeartPulse, Menu, X } from 'lucide-react';
 
 interface NavbarProps {
   onOpenBooking: (department?: string, doctor?: string) => void;
@@ -38,8 +38,11 @@ export function Navbar({ onOpenBooking, activeSection, onNavigate }: NavbarProps
             onNavigate('top');
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
-          className="text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 font-display focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 rounded"
+          className="flex items-center gap-2 text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 font-display focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 rounded"
         >
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-700 text-white" aria-hidden="true">
+            <HeartPulse className="h-5 w-5" />
+          </span>
           Apex Care
         </a>
 
