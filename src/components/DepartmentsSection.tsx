@@ -121,6 +121,8 @@ export function DepartmentsSection({ onBookDepartment }: DepartmentsSectionProps
                             ? 'text-teal-900'
                             : dept.id === 'emergency'
                               ? 'text-teal-900'
+                              : dept.id === 'orthopedics'
+                                ? 'text-teal-900'
                             : 'text-slate-900'
                       }`}
                     >

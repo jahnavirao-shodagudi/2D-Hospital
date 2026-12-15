@@ -33,7 +33,7 @@ export function Footer() {
               </a>
             </li>
             <li>
-              <a href="#departments" className="hover:text-teal-800 transition-colors">
+              <a href="#departments" className="text-teal-900 hover:text-teal-950 transition-colors">
                 Orthopedics & Joint Restoration
               </a>
             </li>
