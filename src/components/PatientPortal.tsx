@@ -68,7 +68,7 @@ export function PatientPortal({
             <p className="text-xs font-semibold uppercase tracking-wider text-teal-800 mb-1">
               Patient Portal
             </p>
-            <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-teal-900 tracking-tight">
               Clinical Records, Wait Times & Insurance
             </h2>
           </div>
