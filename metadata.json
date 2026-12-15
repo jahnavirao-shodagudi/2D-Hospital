@@ -1,0 +1,6 @@
+{
+  "name": "Apex Care Medical Center",
+  "description": "A modern 2D hospital website featuring an interactive 2D campus floorplan and wayfinding map, AI clinical symptom triage, specialist directory, appointment scheduler, and patient portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
