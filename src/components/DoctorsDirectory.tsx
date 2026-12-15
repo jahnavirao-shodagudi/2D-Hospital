@@ -97,15 +97,17 @@ export function DoctorsDirectory({ onBookDoctor }: DoctorsDirectoryProps) {
                 <div className="space-y-5">
                   <div className="flex items-start gap-4">
                     {showPhoto ? (
-                      <img
-                        src={doc.image}
-                        alt={doc.name}
-                        referrerPolicy="no-referrer"
-                        onError={() =>
-                          setFailedPortraits((prev) => ({ ...prev, [doc.id]: true }))
-                        }
-                        className="w-16 h-16 rounded-xl object-cover border border-slate-200 shrink-0"
-                      />
+                      <div className="group w-16 h-16 rounded-xl border border-slate-200 shrink-0 overflow-hidden">
+                        <img
+                          src={doc.image}
+                          alt={doc.name}
+                          referrerPolicy="no-referrer"
+                          onError={() =>
+                            setFailedPortraits((prev) => ({ ...prev, [doc.id]: true }))
+                          }
+                          className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                        />
+                      </div>
                     ) : (
                       <div
                         className={`w-16 h-16 rounded-xl border flex items-center justify-center font-bold text-lg shrink-0 ${doc.avatarColor}`}
