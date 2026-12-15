@@ -185,6 +185,7 @@ export const DOCTORS: Doctor[] = [
     experience: '19 Years',
     initials: 'NA',
     avatarColor: 'bg-indigo-50 text-indigo-800 border-indigo-200',
+    image: HOSPITAL_IMAGES.doctorFemale,
     bio: 'Leads precision immunotherapy protocols and molecularly targeted clinical oncology trials.',
     availableDays: ['Tue', 'Wed', 'Thu'],
     languages: ['English', 'Arabic'],
