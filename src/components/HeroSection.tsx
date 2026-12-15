@@ -138,7 +138,7 @@ export function HeroSection({
       <div className="mt-10 grid grid-cols-2 lg:grid-cols-4 border border-slate-200 rounded-2xl bg-white divide-y lg:divide-y-0 lg:divide-x divide-slate-200">
         <div className="p-6">
           <p className="text-xs font-medium text-slate-500">Current ER Wait Time</p>
-          <p className="text-2xl sm:text-3xl font-bold text-slate-900 mt-1 font-mono tabular-nums">6 min</p>
+          <p className="text-2xl sm:text-3xl font-bold text-slate-900 mt-1 font-mono tabular-nums">7 min</p>
           <p className="text-xs text-teal-800 mt-1">Updated every 5 minutes · Level 1 Trauma</p>
         </div>
         <div className="p-6">
