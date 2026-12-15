@@ -80,7 +80,11 @@ export function Navbar({ onOpenBooking, activeSection, onNavigate }: NavbarProps
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="md:hidden p-2 text-slate-700 hover:text-slate-900 rounded-lg border border-slate-200 cursor-pointer"
           >
-            {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            {mobileMenuOpen ? (
+              <X className="w-5 h-5 rotate-90 transition-transform duration-300 ease-in-out motion-reduce:transition-none" />
+            ) : (
+              <Menu className="w-5 h-5 transition-transform duration-300 ease-in-out motion-reduce:transition-none" />
+            )}
           </button>
         </div>
       </div>
