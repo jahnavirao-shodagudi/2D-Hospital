@@ -74,8 +74,9 @@ export function HeroSection({
               <button
                 type="button"
                 onClick={() => onJumpToSection('triage')}
-                className="px-4 py-2.5 bg-white hover:bg-slate-50 text-slate-800 text-sm font-semibold rounded-lg border border-slate-200 transition-colors cursor-pointer whitespace-nowrap shrink-0"
+                className="px-4 py-2.5 bg-white hover:bg-slate-50 text-slate-800 text-sm font-semibold rounded-lg border border-slate-200 transition-colors cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-2"
               >
+                <HeartPulse className="w-4 h-4 text-teal-700" aria-hidden="true" />
                 Symptom Triage
               </button>
             </div>
