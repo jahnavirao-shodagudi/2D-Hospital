@@ -143,7 +143,7 @@ export function HeroSection({
         </div>
         <div className="p-6">
           <p className="text-xs font-medium text-slate-500">Board-Certified Faculty</p>
-          <p className="text-2xl sm:text-3xl font-bold text-slate-900 mt-1 font-mono tabular-nums">142</p>
+          <p className="text-2xl sm:text-3xl font-bold text-slate-900 mt-1 font-mono tabular-nums">143</p>
           <p className="text-xs text-slate-600 mt-1">Across 6 specialized clinical institutes</p>
         </div>
         <div className="p-6">
