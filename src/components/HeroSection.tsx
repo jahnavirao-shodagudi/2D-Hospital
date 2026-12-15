@@ -148,7 +148,7 @@ export function HeroSection({
         </div>
         <div className="p-6">
           <p className="text-xs font-medium text-slate-500">Open ICU & Trauma Beds</p>
-          <p className="text-2xl sm:text-3xl font-bold text-slate-900 mt-1 font-mono tabular-nums">22 / 120</p>
+          <p className="text-2xl sm:text-3xl font-bold text-slate-900 mt-1 font-mono tabular-nums">23/120</p>
           <p className="text-xs text-slate-600 mt-1">Ready for immediate inpatient admission</p>
         </div>
         <div className="p-6">
